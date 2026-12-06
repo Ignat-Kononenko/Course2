@@ -1,0 +1,29 @@
+{
+  "ComputerType": "Сервер",
+  "Processor": {
+    "Manufactures": "Intel",
+    "Series": 76.0,
+    "Model": "56gf",
+    "CoreCount": 4.0,
+    "Frequency": 4.0,
+    "MaxFrequency": 4.0,
+    "ArchitectureBitWidth": "64-bit",
+    "CacheSize": "L2"
+  },
+  "GraphicsCard": {
+    "Manufactures": "NVIDIA",
+    "Series": 55.0,
+    "Model": "t46",
+    "Frequency": 5.0,
+    "MemorySize": 4.0
+  },
+  "RAM": {
+    "Size": 5.0,
+    "Type": "gds"
+  },
+  "HardDrive": {
+    "Size": 45.0,
+    "Type": "gd"
+  },
+  "PurchaseDate": "2025-03-03"
+}

@@ -1,0 +1,11 @@
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\bin\Debug\net8.0\DAL003.deps.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\bin\Debug\net8.0\DAL003.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\bin\Debug\net8.0\DAL003.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\DAL003.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\DAL003.AssemblyInfoInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\DAL003.AssemblyInfo.cs
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\DAL003.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\DAL003.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\refint\DAL003.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\DAL003.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab3\ASPA\DAL003\obj\Debug\net8.0\ref\DAL003.dll

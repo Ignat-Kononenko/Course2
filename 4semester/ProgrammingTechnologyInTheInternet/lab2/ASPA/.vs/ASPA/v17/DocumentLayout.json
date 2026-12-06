@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\wwwroot\\neumann.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\wwwroot\\neumann.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16633D0B-3207-4540-B8EB-39AEAC37C633}|ASPA003_3\\ASPA003_3.csproj|d:\\labs\\4semestr\\programmingtechnologyintheinternet\\labs\\lab2\\aspa\\aspa003_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16633D0B-3207-4540-B8EB-39AEAC37C633}|ASPA003_3\\ASPA003_3.csproj|solutionrelative:aspa003_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\aspa002_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\aspa002_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\aspa002_2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\aspa002_2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\picture\\jpg\\neumann.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\picture\\jpg\\neumann.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\a6a4c2331ed22e6fa87d9e34304e520d908aa115fd896b8647e5fff9303e3f4d\\ExceptionHandlerMiddlewareImpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\wwwroot\\js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\wwwroot\\js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_2\\wwwroot\\css\\index.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4E3E4B-FD49-4728-8237-22C79B73935E}|ASPA002_2\\ASPA002_2.csproj|solutionrelative:aspa002_2\\wwwroot\\css\\index.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\aspa002_1\\wwwroot\\js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{33932134-6415-4EB8-BB33-1E725952A993}|ASPA002_1\\ASPA002_1.csproj|solutionrelative:aspa002_1\\wwwroot\\js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 328,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA003_3\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA003_3\\Program.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA003_3\\Program.cs",
+              "RelativeToolTip": "ASPA003_3\\Program.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwBoAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T12:51:38.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Neumann.html",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\Neumann.html",
+              "RelativeDocumentMoniker": "ASPA002_2\\wwwroot\\Neumann.html",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\Neumann.html",
+              "RelativeToolTip": "ASPA002_2\\wwwroot\\Neumann.html",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-02-24T11:29:56.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA002_2\\Program.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\Program.cs",
+              "RelativeToolTip": "ASPA002_2\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T11:27:17.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Neumann.jpg",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\Picture\\jpg\\Neumann.jpg",
+              "RelativeDocumentMoniker": "ASPA002_2\\Picture\\jpg\\Neumann.jpg",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\Picture\\jpg\\Neumann.jpg",
+              "RelativeToolTip": "ASPA002_2\\Picture\\jpg\\Neumann.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-03-03T14:10:32.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA002_1\\Program.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\Program.cs",
+              "RelativeToolTip": "ASPA002_1\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:09:55.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExceptionHandlerMiddlewareImpl.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\a6a4c2331ed22e6fa87d9e34304e520d908aa115fd896b8647e5fff9303e3f4d\\ExceptionHandlerMiddlewareImpl.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\a6a4c2331ed22e6fa87d9e34304e520d908aa115fd896b8647e5fff9303e3f4d\\ExceptionHandlerMiddlewareImpl.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AQIAACcAAAAAAAAAAAAYwDgAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T13:24:36.31Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ASPA002_2.csproj",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\ASPA002_2.csproj",
+              "RelativeDocumentMoniker": "ASPA002_2\\ASPA002_2.csproj",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\ASPA002_2.csproj",
+              "RelativeToolTip": "ASPA002_2\\ASPA002_2.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-02-24T11:27:15.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ASPA002_1\\wwwroot\\index.html",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\wwwroot\\index.html",
+              "RelativeToolTip": "ASPA002_1\\wwwroot\\index.html",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAAAUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-02-24T07:44:13.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ASPA002_1.csproj",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\ASPA002_1.csproj",
+              "RelativeDocumentMoniker": "ASPA002_1\\ASPA002_1.csproj",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\ASPA002_1.csproj",
+              "RelativeToolTip": "ASPA002_1\\ASPA002_1.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-02-24T07:41:57.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Calc.js",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\js\\Calc.js",
+              "RelativeDocumentMoniker": "ASPA002_1\\js\\Calc.js",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\js\\Calc.js",
+              "RelativeToolTip": "ASPA002_1\\js\\Calc.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-24T11:34:20.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\appsettings.json",
+              "RelativeDocumentMoniker": "ASPA002_1\\appsettings.json",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\appsettings.json",
+              "RelativeToolTip": "ASPA002_1\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-24T11:33:17.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\css\\index.css",
+              "RelativeDocumentMoniker": "ASPA002_2\\wwwroot\\css\\index.css",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\css\\index.css",
+              "RelativeToolTip": "ASPA002_2\\wwwroot\\css\\index.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-02-24T11:34:35.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\appsettings.json",
+              "RelativeDocumentMoniker": "ASPA002_2\\appsettings.json",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\appsettings.json",
+              "RelativeToolTip": "ASPA002_2\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-24T12:29:43.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\wwwroot\\css\\index.css",
+              "RelativeDocumentMoniker": "ASPA002_1\\wwwroot\\css\\index.css",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\wwwroot\\css\\index.css",
+              "RelativeToolTip": "ASPA002_1\\wwwroot\\css\\index.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-02-24T07:52:29.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Calc.js",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\js\\Calc.js",
+              "RelativeDocumentMoniker": "ASPA002_2\\wwwroot\\js\\Calc.js",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\js\\Calc.js",
+              "RelativeToolTip": "ASPA002_2\\wwwroot\\js\\Calc.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAA+wA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-24T11:31:48.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ASPA002_1\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ASPA002_1\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-24T11:52:54.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\css\\index.css",
+              "RelativeDocumentMoniker": "ASPA002_2\\wwwroot\\css\\index.css",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\css\\index.css",
+              "RelativeToolTip": "ASPA002_2\\wwwroot\\css\\index.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-02-24T11:32:08.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Calc.js",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\wwwroot\\js\\Calc.js",
+              "RelativeDocumentMoniker": "ASPA002_1\\wwwroot\\js\\Calc.js",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_1\\wwwroot\\js\\Calc.js",
+              "RelativeToolTip": "ASPA002_1\\wwwroot\\js\\Calc.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAA+wAQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-24T08:19:03.183Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

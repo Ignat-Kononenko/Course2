@@ -1,0 +1,8 @@
+﻿{
+  "Celebrities": {
+    "PhotosFolderRequestPath": "/Photos",
+    "PhotosFolder": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab9\\laba 8\\ASPA\\ASPA008_1\\Photos",
+    "ConnectionString": "Server=DESKTOP-M0DRJL8;Database=Lab6;Trusted_Connection=True;TrustServerCertificate=True;",
+    "ISO3166alpha2Path": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab9\\laba 8\\ASPA\\ASPA008_1\\CountryCodes\\iso3166-1-alpha2-country-codes.json"
+  }
+}

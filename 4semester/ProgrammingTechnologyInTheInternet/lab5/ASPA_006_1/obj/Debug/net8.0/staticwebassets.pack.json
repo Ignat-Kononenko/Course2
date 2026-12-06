@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\js\\celebrities.js",
+      "PackagePath": "staticwebassets\\js\\celebrities.js"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\styles\\style.css",
+      "PackagePath": "staticwebassets\\styles\\style.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ASPA_006_1.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ASPA_006_1.props",
+      "PackagePath": "build\\ASPA_006_1.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ASPA_006_1.props",
+      "PackagePath": "buildMultiTargeting\\ASPA_006_1.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ASPA_006_1.props",
+      "PackagePath": "buildTransitive\\ASPA_006_1.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

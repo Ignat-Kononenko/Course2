@@ -1,0 +1,61 @@
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.deps.json
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.dll
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.pdb
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.AssemblyReference.cache
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfoInputs.cache
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfo.cs
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.CoreCompileInputs.cache
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.sourcelink.json
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Cele.76F26888.Up2Date
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\refint\DAL_Celebrity_MSSQL.dll
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity_MSSQL\obj\Debug\net8.0\ref\DAL_Celebrity_MSSQL.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.deps.json
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.AssemblyReference.cache
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.GeneratedMSBuildEditorConfig.editorconfig
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfoInputs.cache
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfo.cs
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.CoreCompileInputs.cache
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Cele.76F26888.Up2Date
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\refint\DAL_Celebrity_MSSQL.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\ref\DAL_Celebrity_MSSQL.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.deps.json
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.pdb
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.AssemblyReference.cache
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.GeneratedMSBuildEditorConfig.editorconfig
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfoInputs.cache
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfo.cs
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.CoreCompileInputs.cache
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Cele.76F26888.Up2Date
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\refint\DAL_Celebrity_MSSQL.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity_MSSQL\obj\Debug\net8.0\ref\DAL_Celebrity_MSSQL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.deps.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.AssemblyReference.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfoInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.AssemblyInfo.cs
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Cele.76F26888.Up2Date
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\refint\DAL_Celebrity_MSSQL.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity_MSSQL\obj\Debug\net8.0\ref\DAL_Celebrity_MSSQL.dll

@@ -1,0 +1,45 @@
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.deps.json
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.dll
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.pdb
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfoInputs.cache
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfo.cs
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.csproj.CoreCompileInputs.cache
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.sourcelink.json
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.dll
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\refint\DAL_Celebrity.dll
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.pdb
+C:\Users\Manmade\Desktop\4sem\IPT\Lab code\lab_6\ASPA_006\DAL_Celebrity\obj\Debug\net8.0\ref\DAL_Celebrity.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.deps.json
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.GeneratedMSBuildEditorConfig.editorconfig
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfoInputs.cache
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfo.cs
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.csproj.CoreCompileInputs.cache
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\refint\DAL_Celebrity.dll
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.pdb
+D:\education\2025\Poit_4sem\ТПИ\Labs\ASPA_6\DAL_Celebrity\obj\Debug\net8.0\ref\DAL_Celebrity.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.deps.json
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.pdb
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.GeneratedMSBuildEditorConfig.editorconfig
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfoInputs.cache
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfo.cs
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.csproj.CoreCompileInputs.cache
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\refint\DAL_Celebrity.dll
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.pdb
+E:\TexProgVInternete\ЛАБ6\DAL_Celebrity\obj\Debug\net8.0\ref\DAL_Celebrity.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.deps.json
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfoInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfo.cs
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\refint\DAL_Celebrity.dll
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.pdb
+D:\labs\4semestr\ProgrammingTechnologyInTheInternet\labs\lab5\DAL_Celebrity\obj\Debug\net8.0\ref\DAL_Celebrity.dll

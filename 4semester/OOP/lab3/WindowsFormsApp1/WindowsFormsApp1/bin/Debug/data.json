@@ -1,0 +1,89 @@
+[
+  {
+    "ComputerType": "Сервер",
+    "Processor": {
+      "Manufactures": "Intel",
+      "Series": 3.0,
+      "Model": "hg",
+      "CoreCount": 1.0,
+      "Frequency": 1.0,
+      "MaxFrequency": 2.0,
+      "ArchitectureBitWidth": "64-bit",
+      "CacheSize": "L3"
+    },
+    "GraphicsCard": {
+      "Manufactures": "NVIDIA",
+      "Series": 2.0,
+      "Model": "gg",
+      "Frequency": 2.0,
+      "MemorySize": 2.0
+    },
+    "RAM": {
+      "Size": 2.0,
+      "Type": "gg"
+    },
+    "HardDrive": {
+      "Size": 3.0,
+      "Type": "gf"
+    },
+    "PurchaseDate": "2025-03-07"
+  },
+  {
+    "ComputerType": "Ноутбук",
+    "Processor": {
+      "Manufactures": "Intel",
+      "Series": 4.0,
+      "Model": "hgh",
+      "CoreCount": 2.0,
+      "Frequency": 2.0,
+      "MaxFrequency": 3.0,
+      "ArchitectureBitWidth": "64-bit",
+      "CacheSize": "L2"
+    },
+    "GraphicsCard": {
+      "Manufactures": "AMD",
+      "Series": 3.0,
+      "Model": "h",
+      "Frequency": 2.0,
+      "MemorySize": 2.0
+    },
+    "RAM": {
+      "Size": 2.0,
+      "Type": "hh"
+    },
+    "HardDrive": {
+      "Size": 2.0,
+      "Type": "hh"
+    },
+    "PurchaseDate": "2025-03-14"
+  },
+  {
+    "ComputerType": "Сервер",
+    "Processor": {
+      "Manufactures": "Intel",
+      "Series": 3.0,
+      "Model": "hg",
+      "CoreCount": 1.0,
+      "Frequency": 1.0,
+      "MaxFrequency": 2.0,
+      "ArchitectureBitWidth": "64-bit",
+      "CacheSize": "L3"
+    },
+    "GraphicsCard": {
+      "Manufactures": "NVIDIA",
+      "Series": 2.0,
+      "Model": "gg",
+      "Frequency": 2.0,
+      "MemorySize": 2.0
+    },
+    "RAM": {
+      "Size": 2.0,
+      "Type": "gg"
+    },
+    "HardDrive": {
+      "Size": 3.0,
+      "Type": "gf"
+    },
+    "PurchaseDate": "2025-03-07"
+  }
+]

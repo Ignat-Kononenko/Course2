@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ASPA002_1", "ASPA002_1\ASPA002_1.csproj", "{33932134-6415-4EB8-BB33-1E725952A993}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASPA002_2", "ASPA002_2\ASPA002_2.csproj", "{7C4E3E4B-FD49-4728-8237-22C79B73935E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASPA003_3", "ASPA003_3\ASPA003_3.csproj", "{16633D0B-3207-4540-B8EB-39AEAC37C633}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33932134-6415-4EB8-BB33-1E725952A993}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33932134-6415-4EB8-BB33-1E725952A993}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33932134-6415-4EB8-BB33-1E725952A993}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33932134-6415-4EB8-BB33-1E725952A993}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C4E3E4B-FD49-4728-8237-22C79B73935E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C4E3E4B-FD49-4728-8237-22C79B73935E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C4E3E4B-FD49-4728-8237-22C79B73935E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C4E3E4B-FD49-4728-8237-22C79B73935E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16633D0B-3207-4540-B8EB-39AEAC37C633}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16633D0B-3207-4540-B8EB-39AEAC37C633}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16633D0B-3207-4540-B8EB-39AEAC37C633}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16633D0B-3207-4540-B8EB-39AEAC37C633}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B64048A4-48E0-4057-8CFB-FD1478B38967}
+	EndGlobalSection
+EndGlobal

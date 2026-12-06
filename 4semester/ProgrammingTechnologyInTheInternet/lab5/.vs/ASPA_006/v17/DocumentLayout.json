@@ -1,0 +1,378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|d:\\labs\\4semestr\\programmingtechnologyintheinternet\\labs\\lab5\\dal_celebrity_mssql\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB1EAB-DBB9-452B-B3A5-82489BAAAB9D}|DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj|d:\\labs\\4semestr\\programmingtechnologyintheinternet\\labs\\lab5\\dal_celebrity_mssql_test\\dal_celebrity_mssql_test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A5DB1EAB-DBB9-452B-B3A5-82489BAAAB9D}|DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj|solutionrelative:dal_celebrity_mssql_test\\dal_celebrity_mssql_test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity_mssql\\lifeevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\lifeevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity_mssql\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C139424-B8D9-4B67-8C21-CEBDDB9356BB}|DAL_Celebrity\\DAL_Celebrity.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity\\dal_celebrity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C139424-B8D9-4B67-8C21-CEBDDB9356BB}|DAL_Celebrity\\DAL_Celebrity.csproj|solutionrelative:dal_celebrity\\dal_celebrity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab6\\ASPA_006\\ASPA006_1\\bin\\Debug\\net8.0\\Celebrities.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\celebrities.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\celebrities.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\aspa_006_1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\aspa_006_1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\wwwroot\\styles\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\wwwroot\\styles\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\wwwroot\\js\\celebrities.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\wwwroot\\js\\celebrities.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity_mssql\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\app.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\app.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\bin\\Debug\\net8.0\\Celebrities.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ASPA_006_1\\bin\\Debug\\net8.0\\Celebrities.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\celebritiesconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\celebritiesconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\aspa_006_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C00BFA70-F087-4705-8D79-9EF7C55BE91D}|ASPA_006_1\\ASPA_006_1.csproj|solutionrelative:aspa_006_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity_mssql\\exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB1EAB-DBB9-452B-B3A5-82489BAAAB9D}|DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity_mssql_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB1EAB-DBB9-452B-B3A5-82489BAAAB9D}|DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj|solutionrelative:dal_celebrity_mssql_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB1EAB-DBB9-452B-B3A5-82489BAAAB9D}|DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity_mssql_test\\dal_celebrity_mssql_test.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A5DB1EAB-DBB9-452B-B3A5-82489BAAAB9D}|DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj|solutionrelative:dal_celebrity_mssql_test\\dal_celebrity_mssql_test.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C139424-B8D9-4B67-8C21-CEBDDB9356BB}|DAL_Celebrity\\DAL_Celebrity.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C139424-B8D9-4B67-8C21-CEBDDB9356BB}|DAL_Celebrity\\DAL_Celebrity.csproj|solutionrelative:dal_celebrity\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\dal_celebrity_mssql\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76F1077B-7AF2-405C-8EF5-9392C998D96D}|DAL_Celebrity_MSSQL\\DAL_Celebrity_MSSQL.csproj|solutionrelative:dal_celebrity_mssql\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 328,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DAL_Celebrity_MSSQL_Test",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-14T14:00:06.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Celebrities.config.json",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\Celebrities.config.json",
+              "RelativeDocumentMoniker": "ASPA_006_1\\Celebrities.config.json",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\Celebrities.config.json",
+              "RelativeToolTip": "ASPA_006_1\\Celebrities.config.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-05T17:47:27.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DAL_Celebrity_MSSQL_Test",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL_Test\\DAL_Celebrity_MSSQL_Test.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-07T13:47:41.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Context.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Context.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Context.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Context.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Context.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:46:09.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\styles\\style.css",
+              "RelativeDocumentMoniker": "ASPA_006_1\\wwwroot\\styles\\style.css",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\styles\\style.css",
+              "RelativeToolTip": "ASPA_006_1\\wwwroot\\styles\\style.css",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-05T17:48:01.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Celebrities.config.json",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab6\\ASPA_006\\ASPA006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "RelativeDocumentMoniker": "..\\lab6\\ASPA_006\\ASPA006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab6\\ASPA_006\\ASPA006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "RelativeToolTip": "..\\lab6\\ASPA_006\\ASPA006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-07T21:33:04.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DAL_Celebrity.csproj",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity\\DAL_Celebrity.csproj",
+              "RelativeDocumentMoniker": "DAL_Celebrity\\DAL_Celebrity.csproj",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity\\DAL_Celebrity.csproj",
+              "RelativeToolTip": "DAL_Celebrity\\DAL_Celebrity.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-05T17:45:59.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Repository.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Repository.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Repository.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Repository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAQAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:47:08.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LifeEvent.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\LifeEvent.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\LifeEvent.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\LifeEvent.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\LifeEvent.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:47:07.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Init.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Init.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Init.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Init.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Init.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:46:44.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\appsettings.json",
+              "RelativeDocumentMoniker": "ASPA_006_1\\appsettings.json",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\appsettings.json",
+              "RelativeToolTip": "ASPA_006_1\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-05T17:47:41.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA_006_1\\Program.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\Program.cs",
+              "RelativeToolTip": "ASPA_006_1\\Program.cs",
+              "ViewState": "AQIAAKUAAAAAAAAAAAAQwPYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:47:25.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ASPA_006_1\\wwwroot\\index.html",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\index.html",
+              "RelativeToolTip": "ASPA_006_1\\wwwroot\\index.html",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-07T22:07:03.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ASPA_006_1",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\ASPA_006_1.csproj",
+              "RelativeDocumentMoniker": "ASPA_006_1\\ASPA_006_1.csproj",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\ASPA_006_1.csproj",
+              "RelativeToolTip": "ASPA_006_1\\ASPA_006_1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-07T22:10:46.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL_Test\\Program.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL_Test\\Program.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL_Test\\Program.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL_Test\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHMAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:47:09.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "celebrities.js",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\js\\celebrities.js",
+              "RelativeDocumentMoniker": "ASPA_006_1\\wwwroot\\js\\celebrities.js",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\wwwroot\\js\\celebrities.js",
+              "RelativeToolTip": "ASPA_006_1\\wwwroot\\js\\celebrities.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-05T17:47:47.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "app.http",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\app.http",
+              "RelativeDocumentMoniker": "ASPA_006_1\\app.http",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\app.http",
+              "RelativeToolTip": "ASPA_006_1\\app.http",
+              "ViewState": "AQIAABgAAAAAAAAAAAAYwFoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-05-07T14:14:11.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CelebritiesConfig.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\CelebritiesConfig.cs",
+              "RelativeDocumentMoniker": "ASPA_006_1\\CelebritiesConfig.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\CelebritiesConfig.cs",
+              "RelativeToolTip": "ASPA_006_1\\CelebritiesConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T14:15:13.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Celebrities.config.json",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "RelativeDocumentMoniker": "ASPA_006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\ASPA_006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "RelativeToolTip": "ASPA_006_1\\bin\\Debug\\net8.0\\Celebrities.config.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-07T21:31:55.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DAL.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity\\DAL.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity\\DAL.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity\\DAL.cs",
+              "RelativeToolTip": "DAL_Celebrity\\DAL.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:46:00.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Exceptions.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Exceptions.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Exceptions.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Exceptions.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Exceptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:46:41.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Celebrity.cs",
+              "DocumentMoniker": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "RelativeDocumentMoniker": "DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "ToolTip": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab5\\DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "RelativeToolTip": "DAL_Celebrity_MSSQL\\Celebrity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:46:07.994Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\Neumann.html",
+      "PackagePath": "staticwebassets\\Neumann.html"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\css\\index.css",
+      "PackagePath": "staticwebassets\\css\\index.css"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\jpq\\Berners-Lee.jpg",
+      "PackagePath": "staticwebassets\\jpq\\Berners-Lee.jpg"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\jpq\\Chomsky.jpg",
+      "PackagePath": "staticwebassets\\jpq\\Chomsky.jpg"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\jpq\\Codd.jpg",
+      "PackagePath": "staticwebassets\\jpq\\Codd.jpg"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\jpq\\Dijkstra.jpg",
+      "PackagePath": "staticwebassets\\jpq\\Dijkstra.jpg"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\jpq\\Knuth.jpg",
+      "PackagePath": "staticwebassets\\jpq\\Knuth.jpg"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\jpq\\Linus.jpg",
+      "PackagePath": "staticwebassets\\jpq\\Linus.jpg"
+    },
+    {
+      "Id": "D:\\labs\\4semestr\\ProgrammingTechnologyInTheInternet\\labs\\lab2\\ASPA\\ASPA002_2\\wwwroot\\js\\Calc.js",
+      "PackagePath": "staticwebassets\\js\\Calc.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ASPA002_2.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ASPA002_2.props",
+      "PackagePath": "build\\ASPA002_2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ASPA002_2.props",
+      "PackagePath": "buildMultiTargeting\\ASPA002_2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ASPA002_2.props",
+      "PackagePath": "buildTransitive\\ASPA002_2.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
